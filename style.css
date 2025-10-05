@@ -1,0 +1,27 @@
+body {
+    font-family: Overpass;
+    background-color: #f9ebc88d;
+    color: #644536;
+    text-align: center;
+    padding: 25px;
+  }
+
+  h1, h2, h3 {
+    font-family: Chivo;
+    color: #0C0A3E;
+  }
+picture.img-circle {
+  border-radius: 50%;
+}
+a{
+  text-decoration: none;
+  background-color: #BA6E6E;
+  color: white;
+  padding: 15px;
+  border-radius:5px;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+  transition:1s ease;
+}
+a:hover{
+  background-color: #964A4A;
+}
